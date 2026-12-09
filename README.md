@@ -1,6 +1,7 @@
 # See It and Say It S1（簡體版・學生版）
 
-網址：https://claudecat30-sys.github.io/SeeItAndSayIt_cn_s1_stu/
+- 預覽網址：https://claudecat30-sys.github.io/SeeItAndSayIt_cn_s1_stu/
+- 倉庫：https://github.com/claudecat30-sys/SeeItAndSayIt_cn_s1_stu
 
 - 入口頁 `index.html`：登入後直接進這一級的封面，按「開始」進學生版首頁。
 - `S1/`：這一級的全部內容（頁面、圖片、動畫、預錄語音）。
